@@ -18,3 +18,4 @@
      **key : VITE_SITEURL    value: https://docs.virakcloud.com**
 
      **key : VITE_COMMENT_URL    value: https://comment.docs.virakcloud.com**
+9. The content of the CNAME file in the root and docs directories must be changed to **docs.virakcloud.com**
